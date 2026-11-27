@@ -1,0 +1,45 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("{{root}}")
+views:
+  - type: table
+    name: Maps
+    filters:
+      and:
+        - note.tags.contains("wayfinder/map")
+    order:
+      - file.name
+  - type: table
+    name: Open decisions
+    filters:
+      or:
+        - note.tags.contains("wayfinder/research/open")
+        - note.tags.contains("wayfinder/prototype/open")
+        - note.tags.contains("wayfinder/grilling/open")
+        - note.tags.contains("wayfinder/task/open")
+    groupBy:
+      property: note.map
+      direction: ASC
+    order:
+      - file.name
+      - note.order
+      - note.blocked-by
+    sort:
+      - property: note.order
+        direction: ASC
+  - type: table
+    name: Open implementation work
+    filters:
+      and:
+        - note.tags.contains("ticket/open")
+    order:
+      - file.name
+      - note.blocked-by
+  - type: table
+    name: References needing review
+    filters:
+      and:
+        - note["code-review-needed"] == true
+    order:
+      - file.name
