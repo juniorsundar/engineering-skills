@@ -8,7 +8,7 @@ An implementation-ready design for an adapted Matt Pocock setup skill and a shar
 
 ## Notes
 
-- This effort deliberately uses Matt's existing local-Markdown tracker. See `../../docs/agents/issue-tracker.md` for physical operations. This bootstrap is not the future storage design.
+- This effort deliberately uses Matt's existing local-Markdown tracker. Its conventions were in `docs/agents/issue-tracker.md`, removed once the map was complete. This bootstrap is not the future storage design.
 - Future projects keep `AGENTS.md` and `dev-log.yaml` in the repository. The YAML names an external, project-specific dev-log root and tags applied to every note.
 - Skills operate beneath that root and own their workflow tags and any layout. Tags and Obsidian wikilinks carry semantics instead of a mandatory folder hierarchy. Examples discussed, not yet a finalized lifecycle: `adr/accepted` and `wayfinder/grilling/open`.
 - Markdown notes are authoritative. Obsidian Bases (a core plugin) may provide structured views, not separate state. Required third-party plugin integrations are not part of this design.
