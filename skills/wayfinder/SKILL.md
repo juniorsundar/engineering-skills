@@ -18,12 +18,16 @@ Refer to maps and tickets by their title, written as a link: `[[Dev Logs/My Proj
 
 ## The map
 
-A map is a note tagged `wayfinder/map`. It is an **index**: each decision lives in its ticket, and the map gives a one-line gist and a link. Open tickets are found by searching for notes whose `map` links to this one, so the map never lists them.
+A map is a note tagged `wayfinder/map`. It is an **index**: each decision lives in its ticket, and the map gives a one-line gist and a link. Open tickets are found by searching for notes whose `map` links to this one; the map's Tickets section embeds a base that shows them in Obsidian.
 
 ```markdown
 ## Destination
 
 <What reaching the end of this map looks like: the spec, decision or change this effort is heading for. One or two lines.>
+
+## Tickets
+
+<The contents of map-tickets.base, inside a ```base code block.>
 
 ## Notes
 
@@ -94,7 +98,7 @@ The user brings a loose idea.
 
 1. **Name the destination.** Call the Skill tool twice, for "grilling" and "domain-modeling", to settle what the map is heading for.
 2. **Map the frontier.** Grill again, breadth-first, across the whole space, surfacing open decisions and first steps. Put each question the user did not raise to them; it becomes a ticket only once they agree. If no fog remains and the work fits one session, the user needs no map: stop and ask how they want to proceed.
-3. **Create the map** with Destination and Notes filled in, Decisions so far empty, and the fog in Not yet specified.
+3. **Create the map** with Destination and Notes filled in, the Tickets section holding [map-tickets.base](map-tickets.base) in a ```base code block, Decisions so far empty, and the fog in Not yet specified.
 4. **Create the tickets** you can state now, each with `map` and `order`. Then, in a second pass, add `blocked-by` links between them.
 5. **Resolve the research tickets** you created in parallel, each with its own subagent with a fresh context window, calling the Skill tool with "research".
 6. Stop. Charting is one session's work.

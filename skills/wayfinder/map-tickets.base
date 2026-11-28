@@ -1,0 +1,28 @@
+views:
+  - type: table
+    name: Open decisions
+    filters:
+      and:
+        - note.map.asFile() == this.file
+        - or:
+            - note.tags.contains("wayfinder/research/open")
+            - note.tags.contains("wayfinder/prototype/open")
+            - note.tags.contains("wayfinder/grilling/open")
+            - note.tags.contains("wayfinder/task/open")
+    order:
+      - file.name
+      - note.order
+      - note.blocked-by
+    sort:
+      - property: note.order
+        direction: ASC
+  - type: table
+    name: Open tickets
+    filters:
+      and:
+        - note.tags.contains("ticket/open")
+        - note.spec.asFile().properties.for.asFile() == this.file
+    order:
+      - file.name
+      - note.spec
+      - note.blocked-by

@@ -70,7 +70,7 @@ Quote wikilinks inside YAML. To rename or move a note, first list the notes link
 
 | Note | Frontmatter |
 | --- | --- |
-| Map | Tag `wayfinder/map`. Body sections: Destination, Notes, Decisions so far, Not yet specified, Out of scope. |
+| Map | Tag `wayfinder/map`. Body sections: Destination, Tickets, Notes, Decisions so far, Not yet specified, Out of scope. |
 | Decision ticket | One tag `wayfinder/<type>/open` or `wayfinder/<type>/closed`, where type is `research`, `prototype`, `grilling` or `task`. A quoted `map` link. A positive integer `order`, unique within the map. The body states the question. |
 | Implementation ticket | One tag `ticket/open` or `ticket/closed`. A quoted `spec` link to the spec it implements, when there is one. |
 
@@ -129,3 +129,5 @@ Its views list notes, filtered on frontmatter only:
 | Open decisions | Open decision tickets, grouped by `map`, sorted by `order`, showing `blocked-by`. Use the contract's choosing rule, not this list, to pick work. |
 | Open implementation work | Notes tagged `ticket/open`. |
 | References needing review | Notes with `code-review-needed: true`. |
+
+Each Wayfinder map also embeds a base in its Tickets section, listing that map's open decision tickets (sorted by `order`, with `blocked-by`) and the open implementation tickets of specs whose `for` links to the map. It uses `this.file`, so the same block works in every map. Like the dashboard, it is a list for browsing; the choosing rule picks work.

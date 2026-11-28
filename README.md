@@ -75,7 +75,7 @@ Notes are found by tag, not folder, so skills can lay them out freely beneath th
 | `wayfinder/<type>/open`, `wayfinder/<type>/closed` | Decision ticket |
 | `ticket/open`, `ticket/closed` | Implementation ticket |
 
-The optional dashboard, `<project> dev-log.base`, has four views: maps, open decisions, open implementation work, and notes flagged `code-review-needed`.
+The optional dashboard, `<project> dev-log.base`, has four views: maps, open decisions, open implementation work, and notes flagged `code-review-needed`. Each Wayfinder map also embeds a base listing its own open decisions and the open tickets of its specs.
 
 ## Testing
 
