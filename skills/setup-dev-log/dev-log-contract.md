@@ -66,6 +66,12 @@ Link with the full path from the vault root and a display name:
 
 Quote wikilinks inside YAML. To rename or move a note, first list the notes linking to it and agree the link repairs with the user.
 
+In replies to the user, link a note with a Markdown link to its absolute file path in angle brackets, so harnesses without wikilink support render it as a clickable title:
+
+```markdown
+[Storage findings](</home/you/Vault/Dev Logs/My Project/Storage findings.md>)
+```
+
 ## Tracker
 
 | Note | Frontmatter |

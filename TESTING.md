@@ -16,6 +16,7 @@ Skills are instructions, not code, so a test means running an agent and checking
 
 ## Everywhere
 
+- Note links in replies (`[Title](</absolute/path.md>)`) were clicked and opened from pi in Ghostty. Untested in pi-web and other harnesses.
 - Real use in a project. Every test so far used throwaway projects; `dispersion` is configured but has no notes yet.
 - Behaviour when the project has no `dev-log.yaml`: tested in `domain-modeling` and `research` only.
 

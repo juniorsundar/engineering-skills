@@ -14,7 +14,7 @@ Wayfinder produces decisions. The map is done when nothing is left to decide bef
 
 ## Refer by name
 
-Refer to maps and tickets by their title, written as a link: `[[Dev Logs/My Project/Choose storage|Choose storage]]`. Titles read at a glance; a list of filenames or orders does not.
+Refer to maps and tickets by their title, written as a link. Inside notes, use a wikilink: `[[Dev Logs/My Project/Choose storage|Choose storage]]`. In replies to the user, use the contract's Markdown link form: `[Choose storage](</home/you/Vault/Dev Logs/My Project/Choose storage.md>)`. Titles read at a glance; a list of filenames or orders does not.
 
 ## The map
 
