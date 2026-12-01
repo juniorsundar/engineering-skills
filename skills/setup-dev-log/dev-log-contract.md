@@ -132,8 +132,8 @@ Its views list notes, filtered on frontmatter only:
 | View | Shows |
 | --- | --- |
 | Maps | Notes tagged `wayfinder/map`. |
-| Open decisions | Open decision tickets, grouped by `map`, sorted by `order`, showing `blocked-by`. Use the contract's choosing rule, not this list, to pick work. |
+| Open decisions | Open decision tickets, grouped by `map`, sorted by `order`, with an Open blockers column listing only blockers that are not closed (a missing blocker note stays listed). Use the contract's choosing rule, not this list, to pick work. |
 | Open implementation work | Notes tagged `ticket/open`. |
 | References needing review | Notes with `code-review-needed: true`. |
 
-Each Wayfinder map also embeds a base in its Tickets section, listing that map's open decision tickets (sorted by `order`, with `blocked-by`) and the open implementation tickets of specs whose `for` links to the map. It uses `this.file`, so the same block works in every map. Like the dashboard, it is a list for browsing; the choosing rule picks work.
+Each Wayfinder map also embeds a base in its Tickets section, listing that map's open decision tickets (sorted by `order`, with Open blockers) and the open implementation tickets of specs whose `for` links to the map. It uses `this.file`, so the same block works in every map. Like the dashboard, it is a list for browsing; the choosing rule picks work.

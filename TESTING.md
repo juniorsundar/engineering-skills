@@ -46,6 +46,7 @@ Skills are instructions, not code, so a test means running an agent and checking
 
 ## wayfinder
 
+- The Open blockers column was tested through the CLI on the dashboard only; the map embed uses the identical formula but its rendered column was not checked.
 - The embedded Tickets base was checked by eye in Obsidian 1.15.1, not through the CLI: `base:query` reads only `.base` files. Untested on maps with many tickets, and when a spec's `for` names a decision ticket instead of the map.
 - Charting with the user live, including the rule that questions the user did not raise are put to them before becoming tickets.
 - A prototype ticket where the prototype is built with the user.

@@ -2,6 +2,11 @@ filters:
   and:
     - file.ext == "md"
     - file.inFolder("{{root}}")
+formulas:
+  open_blockers: 'list(note["blocked-by"]).filter(!value.asFile() || !(value.asFile().properties.tags.contains("wayfinder/research/closed") || value.asFile().properties.tags.contains("wayfinder/prototype/closed") || value.asFile().properties.tags.contains("wayfinder/grilling/closed") || value.asFile().properties.tags.contains("wayfinder/task/closed") || value.asFile().properties.tags.contains("ticket/closed")))'
+properties:
+  formula.open_blockers:
+    displayName: Open blockers
 views:
   - type: table
     name: Maps
@@ -24,7 +29,7 @@ views:
     order:
       - file.name
       - note.order
-      - note.blocked-by
+      - formula.open_blockers
     sort:
       - property: note.order
         direction: ASC
@@ -35,7 +40,7 @@ views:
         - note.tags.contains("ticket/open")
     order:
       - file.name
-      - note.blocked-by
+      - formula.open_blockers
   - type: table
     name: References needing review
     filters:
