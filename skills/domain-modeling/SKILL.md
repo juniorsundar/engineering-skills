@@ -25,4 +25,6 @@ Find existing notes by tag: glossaries are tagged `glossary`, ADRs carry one `ad
 
 **Update the glossary as terms settle.** Write each term the moment it is agreed, using [GLOSSARY-FORMAT.md](GLOSSARY-FORMAT.md). The glossary holds definitions only; specs, plans and implementation choices go elsewhere.
 
+**Trace decisions before recommending a change.** Read the relevant accepted ADRs and later linked decisions; distinguish explicit requirements, qualified decisions and your inference. Cite the specific decision a recommendation would change. If required evidence is unavailable, identify the gap instead of claiming the architecture settles it.
+
 **Offer an ADR when a decision is hard to reverse, surprising without context, and the result of a real trade-off.** If any of the three is missing, the decision needs no ADR. Use [ADR-FORMAT.md](ADR-FORMAT.md).

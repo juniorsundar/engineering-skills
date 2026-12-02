@@ -108,7 +108,7 @@ The user brings a loose idea.
 The user names a map, and optionally a ticket. Work in one session per map at a time, and resolve one non-research ticket per session.
 
 1. Load the map.
-2. Choose the ticket: the one the user named, or the next one by the contract's choosing rule. Check the map's tickets as the contract describes first.
+2. Check the map's tickets with `python3 <wayfinder-skill-dir>/check_tracker.py <dev-log-root> <vault-root> <map-note>` (requires PyYAML; install it in a Python environment if missing). Resolve every reported error before choosing work. The checker lists open decisions in order with blockers; choose the named ticket, or the next by the contract's rule.
 3. Resolve it as its tag's type says. Read related tickets and notes as needed, and call the Skill tool for any skills the map's Notes name. When the type is unclear, treat it as grilling.
 4. Close it as the contract describes: write `## Resolution`, switch the tag to `closed`, and add a link and gist to the map.
 5. Turn newly sharp fog into tickets and remove it from Not yet specified. If the answer puts a ticket beyond the destination, rule it out of scope. If it invalidates other tickets, update them.
