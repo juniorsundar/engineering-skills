@@ -17,7 +17,7 @@ Agent skills for software projects that keep durable knowledge out of the repo. 
 | `implement-spec` | `/skill:implement-spec` | Implements a whole spec on an integration branch, after the user approves an orchestration plan. |
 | `tdd` | model-invoked | Red-green test-driven development. |
 | `diagnosing-bugs` | model-invoked | Reproduces, fixes and records a bug, and updates the external issue. |
-| `code-review` | model-invoked | Reviews a diff against the project's standards and its spec. |
+| `code-review` | model-invoked | Reviews a diff for standards, spec compliance, and test distillation. |
 | `guide` | model-invoked | Walks a developer through implementing a ticket themselves. |
 
 All skills read the shared rules in [`skills/setup-dev-log/dev-log-contract.md`](skills/setup-dev-log/dev-log-contract.md): configuration, note identity and links, the tracker, and reference maintenance.

@@ -84,6 +84,9 @@ Skills are instructions, not code, so a test means running an agent and checking
 
 ## code-review
 
+- Three parallel review axes, including test distillation against existing tests outside the diff.
+- Distillation safeguards: known-defect regressions, consequential boundaries, insufficient redundancy evidence, and repository testing standards overriding the smell baseline.
+- Targeted mutation testing in an isolated copy when existing tooling supports it.
 - Saving a review on request.
 - Finding the spec from a branch named after a ticket.
 - No spec found.
